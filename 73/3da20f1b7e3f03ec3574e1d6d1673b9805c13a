@@ -1,0 +1,46 @@
+.gitignore
+  h_51a466375bd2a8 113
+ascend910c/README.md
+  h_51a466375bd2a8 1-64
+ascend910c/bench/bench_inproc_ril.py
+  h_51a466375bd2a8 1-709
+ascend910c/bench/bench_q4.py
+  h_51a466375bd2a8 1-241
+ascend910c/docs/CPU_OVERHEAD_ANALYSIS.md
+  h_51a466375bd2a8 1-49
+ascend910c/patches/apply_draft_vocab_patch.py
+  h_51a466375bd2a8 1-408
+ascend910c/patches/apply_frame_delta_patch.py
+  h_51a466375bd2a8 1-257
+ascend910c/patches/apply_greedy_verify_patch.py
+  h_51a466375bd2a8 1-326
+ascend910c/patches/apply_ingress_cpu_patch.py
+  h_51a466375bd2a8 1-204
+ascend910c/patches/apply_qwen4_ascend_shim.py
+  h_51a466375bd2a8 1-265
+ascend910c/patches/make_serving_dir.py
+  h_51a466375bd2a8 1-108
+ascend910c/patches/qsa_head256_fallback_v2.py
+  h_51a466375bd2a8 1-411
+ascend910c/patches/qwen4_shim/patch_qwen4_config.py
+  h_51a466375bd2a8 1-127
+ascend910c/patches/qwen4_shim/patch_qwen4_parser.py
+  h_51a466375bd2a8 1-85
+ascend910c/patches/qwen4_shim/patch_qwen4_renderer.py
+  h_51a466375bd2a8 1-288
+ascend910c/quant/pack_qwen4_w4a8.py
+  h_51a466375bd2a8 1-627
+ascend910c/quant/test_pack_qwen4_w4a8.py
+  h_51a466375bd2a8 1-176
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "733da20f1b7e3f03ec3574e1d6d1673b9805c13a",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
