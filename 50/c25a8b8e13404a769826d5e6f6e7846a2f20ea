@@ -1,0 +1,62 @@
+ascend910c/README.md
+  h_51a466375bd2a8 3,7-56,60-71,77,80,83,86-95,99-100,102-106,108-111,113,115-124
+ascend910c/bench/analyze_client_json.py
+  h_51a466375bd2a8 1-353
+ascend910c/bench/bench_decode_m1_m3.py
+  h_51a466375bd2a8 1-346
+ascend910c/bench/bench_hc.py
+  h_51a466375bd2a8 1-181
+ascend910c/bench/bench_kv_gather.py
+  h_51a466375bd2a8 1-94
+ascend910c/bench/bench_prefill_2040.py
+  h_51a466375bd2a8 1-308
+ascend910c/bench/prof_one_step.sh
+  h_51a466375bd2a8 1-24
+ascend910c/bench/summarize_npu_prof.py
+  h_51a466375bd2a8 1-61
+ascend910c/patches/apply_deepinfer_runtime_patch.py
+  h_51a466375bd2a8 1-135
+ascend910c/patches/apply_fast_hc_patch.py
+  h_51a466375bd2a8 1-383
+ascend910c/patches/apply_fast_mm_preprocess_patch.py
+  h_51a466375bd2a8 1-152
+ascend910c/patches/apply_fast_qsa_meta_patch.py
+  h_51a466375bd2a8 1-375
+ascend910c/patches/apply_fast_vit_preproc_patch.py
+  h_51a466375bd2a8 1-400
+ascend910c/patches/apply_mtp_skip_topk_patch.py
+  h_51a466375bd2a8 1-119
+ascend910c/patches/apply_prep_split_patch.py
+  h_51a466375bd2a8 1-332
+ascend910c/patches/apply_qwen4_ascend_shim.py
+  h_51a466375bd2a8 17,35
+ascend910c/patches/apply_shared_experts_bf16_fix.py
+  h_51a466375bd2a8 1-102
+ascend910c/patches/apply_step_timer_patch.py
+  h_51a466375bd2a8 1-238
+ascend910c/patches/apply_w8a8_bf16_patch.py
+  h_51a466375bd2a8 1-208
+ascend910c/patches/qsa_head256_fallback_v3.py
+  h_51a466375bd2a8 1-606
+ascend910c/patches/qsa_head256_fallback_v4.py
+  h_51a466375bd2a8 1-852
+ascend910c/results/m8_bf16_120step.summary.json
+  h_51a466375bd2a8 1-75
+ascend910c/results/m8_bf16_120step_mtp4.summary.json
+  h_51a466375bd2a8 1-75
+ascend910c/results/m8_w4a8_120step.summary.json
+  h_51a466375bd2a8 1-76
+ascend910c/scripts/serve_qwen4_ascend910c.sh
+  h_51a466375bd2a8 1-159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "50c25a8b8e13404a769826d5e6f6e7846a2f20ea",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
