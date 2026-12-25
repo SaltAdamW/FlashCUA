@@ -1,0 +1,32 @@
+ascend910c/.gitignore
+  h_51a466375bd2a8 1-5
+ascend910c/EXPERIMENTS.md
+  h_51a466375bd2a8 1-85
+ascend910c/README.md
+  h_51a466375bd2a8 9-10,77-78,83-84
+ascend910c/bench/bench_aim_trainer.py
+  h_51a466375bd2a8 1-2436
+ascend910c/docs/GITHUB_STRATEGIES.md
+  h_51a466375bd2a8 275-308
+ascend910c/patches/apply_fast_hf_imgonly_patch.py
+  h_51a466375bd2a8 1-148
+ascend910c/patches/apply_fast_mm_proc_patch.py
+  h_51a466375bd2a8 1-392
+ascend910c/patches/apply_qsa_nosync_patch.py
+  h_51a466375bd2a8 1-262
+ascend910c/results/aim_lossless_sq_960.json
+  h_51a466375bd2a8 1-1516
+ascend910c/results/aim_lossless_sq_960_h32.json
+  h_51a466375bd2a8 1-1516
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f8ec70daa95f012d513906f7f9a94a5b3da541aa",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
