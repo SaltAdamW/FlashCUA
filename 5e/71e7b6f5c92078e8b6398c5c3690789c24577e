@@ -1,0 +1,50 @@
+ascend910c/README.md
+  h_51a466375bd2a8 9-11,14,32-35,66-68,71,73-75
+ascend910c/bench/bench_ar.py
+  h_51a466375bd2a8 1-132
+ascend910c/bench/bench_gdn_fused.py
+  h_51a466375bd2a8 1-296
+ascend910c/bench/bench_inproc_ril.py
+  h_51a466375bd2a8 668-1201,1207-1216,1246-1251
+ascend910c/bench/bench_mm_ar.py
+  h_51a466375bd2a8 1-186
+ascend910c/bench/check_tp2_qsa_moe.py
+  h_51a466375bd2a8 1-168
+ascend910c/bench/verify_gdn_ple_ckpt.py
+  h_51a466375bd2a8 1-167
+ascend910c/docs/GITHUB_STRATEGIES.md
+  h_51a466375bd2a8 1-274
+ascend910c/patches/apply_emb_pie_merge_patch.py
+  h_51a466375bd2a8 1-192
+ascend910c/patches/apply_fast_cow_copy_patch.py
+  h_51a466375bd2a8 1-402
+ascend910c/patches/apply_fast_gdn_gating_patch.py
+  h_51a466375bd2a8 1-173
+ascend910c/patches/apply_fast_prefill_emb_state_patch.py
+  h_51a466375bd2a8 1-400
+ascend910c/patches/apply_fused_gdn_verify_patch.py
+  h_51a466375bd2a8 1-450
+ascend910c/patches/apply_one_pass_prefill_patch.py
+  h_51a466375bd2a8 1-242
+ascend910c/patches/apply_qsa_fast_dispatch_patch.py
+  h_51a466375bd2a8 1-163
+ascend910c/patches/apply_qsa_v5_prefill_opt_patch.py
+  h_51a466375bd2a8 1-169
+ascend910c/results/w1c_w4a8_tp2_1280_prewarm_15.summary.json
+  h_51a466375bd2a8 1-40
+ascend910c/results/w1c_w4a8_tp2_1920_120.summary.json
+  h_51a466375bd2a8 1-40
+ascend910c/scripts/serve_qwen4_ascend910c.sh
+  h_51a466375bd2a8 83-92,94,98-99,101,113,118,129,156-158,170-171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5e71e7b6f5c92078e8b6398c5c3690789c24577e",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
