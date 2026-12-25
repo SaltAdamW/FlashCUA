@@ -1,0 +1,20 @@
+ascend910c/README.md
+  h_51a466375bd2a8 9-10,35-36,69-70,76
+ascend910c/patches/apply_ple_internal_checkpoint_patch.py
+  h_51a466375bd2a8 1-316
+ascend910c/patches/apply_worker_cache_granularity_patch.py
+  h_51a466375bd2a8 1-98
+ascend910c/results/w1b5f_1pass_1920_120.summary.json
+  h_51a466375bd2a8 1-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "77445adc2c77b5d65681b928c4a6e4cb72995bb4",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
