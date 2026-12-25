@@ -1,0 +1,30 @@
+ascend910c/README.md
+  h_51a466375bd2a8 9-11,39-41,74-76,81
+ascend910c/patches/apply_e2e_hop_timer_patch.py
+  h_51a466375bd2a8 1-271
+ascend910c/patches/apply_fast_gdn_prefill_patch.py
+  h_51a466375bd2a8 1-367
+ascend910c/patches/apply_fast_hc_patch_v21.py
+  h_51a466375bd2a8 1-738
+ascend910c/patches/apply_manual_cpu_bind_patch.py
+  h_51a466375bd2a8 1-162
+ascend910c/patches/apply_one_pass_prefill_patch.py
+  h_51a466375bd2a8 10,19-25,42,49,71-118,123,284,291
+ascend910c/results/w3_bf16_tp4_1pass_1920_120.summary.json
+  h_51a466375bd2a8 1-39
+ascend910c/results/w3h_lossless_1920_120.summary.json
+  h_51a466375bd2a8 1-39
+ascend910c/scripts/serve_qwen4_ascend910c.sh
+  h_51a466375bd2a8 59-60,64-67,81-83,105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e29d796dea207f096a9ed40cbe4239c8f5079fef",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
