@@ -1,0 +1,16 @@
+ascend910c/bench/bench_astra_ssim.py
+  h_51a466375bd2a8 1-1082
+ascend910c/patches/apply_astra_ssim_prune_patch.py
+  h_51a466375bd2a8 1-1083
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d7bf08487098255d8a88f49c76531c02a5278956",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
