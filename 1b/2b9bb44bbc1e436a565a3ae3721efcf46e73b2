@@ -1,0 +1,18 @@
+ascend910c/bench/test_fast_vit_patchify_affine.py
+  h_51a466375bd2a8 1-116
+ascend910c/patches/apply_fast_vit_patchify_affine_patch.py
+  h_51a466375bd2a8 1-210
+ascend910c/scripts/serve_live_ascend910c.sh
+  h_51a466375bd2a8 63,95,154-155
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1b2b9bb44bbc1e436a565a3ae3721efcf46e73b2",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
