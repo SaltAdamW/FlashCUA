@@ -1,0 +1,20 @@
+ascend910c/scripts/serve_live_ascend910c.sh
+  h_51a466375bd2a8 1-220
+live/server.py
+  h_51a466375bd2a8 46-49,79-81,87-90
+live/session.py
+  h_51a466375bd2a8 268-283,288-294,305-312,496-497,508,513,519,524,540-541,725-733,737-739,748
+live/wire.py
+  h_51a466375bd2a8 2,4,6-7,10,17-19,87-91,109-325
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "cc0e66559a5d46f02bfe53b3c2167465d9ca6d21",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
