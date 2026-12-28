@@ -1,0 +1,26 @@
+live/mac/Info.plist
+  h_51a466375bd2a8 5
+live/mac/Package.swift
+  h_51a466375bd2a8 3
+live/mac/Sources/Live/App.swift
+  h_51a466375bd2a8 42,277-307,322,340,345,359,364
+live/mac/Sources/Live/Ears.swift
+  h_51a466375bd2a8 15-19,26-39,67-70,85-92,103-109
+live/mac/Sources/Live/Overlay.swift
+  h_51a466375bd2a8 140,143
+live/net/src/lib.rs
+  h_51a466375bd2a8 12-14,17,59-79,107-237,241-268,321,349
+live/net/src/path.rs
+  h_51a466375bd2a8 34-38,65-81,84,90-93,111,113-118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2da826d4de6bd0be29cdc5c40675d41826b7b151",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
