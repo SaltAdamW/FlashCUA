@@ -1,0 +1,40 @@
+live/backends/vllm.py
+  h_51a466375bd2a8 40-58,75-82,107-111,123-130,231-234,255-256,271
+live/mac/Info.plist
+  h_51a466375bd2a8 5
+live/mac/Package.swift
+  h_51a466375bd2a8 3
+live/mac/Sources/Live/App.swift
+  h_51a466375bd2a8 42,277-307,322,340,345,359,364
+live/mac/Sources/Live/Ears.swift
+  h_51a466375bd2a8 15-19,26-39,67-70,85-92,103-109
+live/mac/Sources/Live/Hands.swift
+  h_51a466375bd2a8 132-149
+live/mac/Sources/Live/Overlay.swift
+  h_51a466375bd2a8 140,143
+live/mac/Sources/Live/main.swift
+  h_51a466375bd2a8 103
+live/net/src/lib.rs
+  h_51a466375bd2a8 12-14,17,59-79,107-237,241-268,321,349
+live/net/src/path.rs
+  h_51a466375bd2a8 34-38,65-81,84,90-93,112,114-119
+live/progtest.py
+  h_51a466375bd2a8 27-28
+live/server.py
+  h_51a466375bd2a8 90
+live/session.py
+  h_51a466375bd2a8 79-84,138-145,167-170,172,225-227,253-258,262,274,381,387-395,474-477,479-486,488-490,492-493,508,517,526,549,570-577,581,591,618-619,622-623,625-626
+live/wire.py
+  h_51a466375bd2a8 2,4,6-7,17-19,92-96,114-330
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "918e7bcfa813d3b0b074fbeda943dea108407acb",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
