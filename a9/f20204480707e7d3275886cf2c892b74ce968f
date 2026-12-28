@@ -1,0 +1,14 @@
+ascend910c/results/w5d_astra_th99_d1_kf6_120.summary.json
+  h_51a466375bd2a8 1-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a9f20204480707e7d3275886cf2c892b74ce968f",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
