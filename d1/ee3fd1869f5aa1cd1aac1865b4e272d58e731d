@@ -1,0 +1,24 @@
+ascend910c/.gitignore
+  h_51a466375bd2a8 3
+ascend910c/EXPERIMENTS.md
+  h_51a466375bd2a8 18-19,42-43,49
+ascend910c/README.md
+  h_51a466375bd2a8 13,16-19,94
+ascend910c/docs/GITHUB_STRATEGIES.md
+  h_51a466375bd2a8 309-340
+ascend910c/results/aim_w5d_bull_960_h32.json
+  h_51a466375bd2a8 1-1516
+ascend910c/results/aim_w5d_sq_960_h32.json
+  h_51a466375bd2a8 1-1516
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d1ee3fd1869f5aa1cd1aac1865b4e272d58e731d",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
