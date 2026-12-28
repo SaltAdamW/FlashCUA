@@ -1,0 +1,22 @@
+ascend910c/README.md
+  h_51a466375bd2a8 9-10,80,87
+ascend910c/bench/bench_inproc_ril.py
+  h_51a466375bd2a8 297-307,310,313,607,698-721,730-731,738,827,885,1041,1244,1275-1276
+ascend910c/bench/test_qsa_fast_prefill_kernels.py
+  h_51a466375bd2a8 1-373
+ascend910c/patches/apply_qsa_fast_prefill_kernels_patch.py
+  h_51a466375bd2a8 1-735
+ascend910c/results/w5c_qsa_fpk_lossless_1920_120.summary.json
+  h_51a466375bd2a8 1-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ed6d880e27a63cffbf6231997294ae4de8193813",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
