@@ -1,0 +1,26 @@
+ascend910c/bench/live_headless_browser.py
+  h_51a466375bd2a8 1-818
+ascend910c/bench/test_live_session_fixes.py
+  h_51a466375bd2a8 1-261
+ascend910c/scripts/serve_live_ascend910c.sh
+  h_51a466375bd2a8 61-63,65-67,69-73,169,171,210
+live/mac/Sources/Live/Hands.swift
+  h_51a466375bd2a8 132-149
+live/mac/Sources/Live/main.swift
+  h_51a466375bd2a8 103
+live/progtest.py
+  h_51a466375bd2a8 27-28
+live/session.py
+  h_51a466375bd2a8 231-236,372,392,452-459,672-675,677-684,686-688,690-691,700,706,715,720-722,724,729,739,743,816-817,820-821,823-824
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b71a749362efe8b53cb349874ec39a68937ab5f7",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
