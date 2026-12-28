@@ -1,0 +1,26 @@
+ascend910c/README.md
+  h_51a466375bd2a8 9-13,97,103-104
+ascend910c/bench/eval_web_aim_trainer.py
+  h_51a466375bd2a8 1-1328
+ascend910c/bench/test_qsa_fast_decode_gather.py
+  h_51a466375bd2a8 1-191
+ascend910c/docs/GITHUB_STRATEGIES.md
+  h_51a466375bd2a8 341-372
+ascend910c/patches/apply_fast_ngram_index_patch.py
+  h_51a466375bd2a8 1-153
+ascend910c/patches/apply_qsa_fast_decode_gather_patch.py
+  h_51a466375bd2a8 1-294
+ascend910c/results/w7a_lossless_1920_120.summary.json
+  h_51a466375bd2a8 1-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fff716eebd67a1ab0d44e946ae500dee3a8aaf39",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
