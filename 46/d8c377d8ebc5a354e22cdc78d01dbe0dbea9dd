@@ -1,0 +1,18 @@
+ascend910c/README.md
+  h_51a466375bd2a8 9-13,92,99
+ascend910c/patches/apply_gdn_prefill_graph_patch.py
+  h_51a466375bd2a8 1-441
+ascend910c/results/w6c_gdn_v4_lossless_1920_120.summary.json
+  h_51a466375bd2a8 1-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "46d8c377d8ebc5a354e22cdc78d01dbe0dbea9dd",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
