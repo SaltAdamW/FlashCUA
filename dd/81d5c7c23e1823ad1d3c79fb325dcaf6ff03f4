@@ -1,0 +1,106 @@
+.gitignore
+  h_51a466375bd2a8 122-138
+ascend910c/.gitignore
+  h_51a466375bd2a8 1-6
+ascend910c/README.md
+  h_51a466375bd2a8 1-77
+ascend910c/bench/live_headless_browser.py
+  h_51a466375bd2a8 1-879
+ascend910c/bench/test_fast_vit_patchify_affine.py
+  h_51a466375bd2a8 1-116
+ascend910c/bench/test_live_session_fixes.py
+  h_51a466375bd2a8 1-231
+ascend910c/bench/test_qsa_fast_decode_gather.py
+  h_51a466375bd2a8 1-191
+ascend910c/bench/test_qsa_fast_prefill_kernels.py
+  h_51a466375bd2a8 1-373
+ascend910c/patches/apply_deepinfer_runtime_patch.py
+  h_51a466375bd2a8 1-135
+ascend910c/patches/apply_draft_vocab_patch.py
+  h_51a466375bd2a8 1-408
+ascend910c/patches/apply_fast_cow_copy_patch.py
+  h_51a466375bd2a8 1-402
+ascend910c/patches/apply_fast_gdn_gating_patch.py
+  h_51a466375bd2a8 1-173
+ascend910c/patches/apply_fast_gdn_prefill_patch.py
+  h_51a466375bd2a8 1-367
+ascend910c/patches/apply_fast_hc_patch_v21.py
+  h_51a466375bd2a8 1-738
+ascend910c/patches/apply_fast_hf_imgonly_patch.py
+  h_51a466375bd2a8 1-148
+ascend910c/patches/apply_fast_mm_preprocess_patch.py
+  h_51a466375bd2a8 1-152
+ascend910c/patches/apply_fast_mm_proc_patch.py
+  h_51a466375bd2a8 1-392
+ascend910c/patches/apply_fast_ngram_index_patch.py
+  h_51a466375bd2a8 1-153
+ascend910c/patches/apply_fast_qsa_meta_patch.py
+  h_51a466375bd2a8 1-375
+ascend910c/patches/apply_fast_seg_tokenize_patch.py
+  h_51a466375bd2a8 1-208
+ascend910c/patches/apply_fast_vit_patchify_affine_patch.py
+  h_51a466375bd2a8 1-210
+ascend910c/patches/apply_fast_vit_preproc_patch.py
+  h_51a466375bd2a8 1-400
+ascend910c/patches/apply_frame_delta_patch.py
+  h_51a466375bd2a8 1-257
+ascend910c/patches/apply_fused_gdn_verify_patch.py
+  h_51a466375bd2a8 1-450
+ascend910c/patches/apply_gdn_prefill_graph_patch.py
+  h_51a466375bd2a8 1-454
+ascend910c/patches/apply_greedy_verify_patch.py
+  h_51a466375bd2a8 1-326
+ascend910c/patches/apply_ingress_cpu_patch.py
+  h_51a466375bd2a8 1-204
+ascend910c/patches/apply_manual_cpu_bind_patch.py
+  h_51a466375bd2a8 1-162
+ascend910c/patches/apply_mtp_skip_topk_patch.py
+  h_51a466375bd2a8 1-119
+ascend910c/patches/apply_one_pass_prefill_patch.py
+  h_51a466375bd2a8 1-296
+ascend910c/patches/apply_ple_internal_checkpoint_patch.py
+  h_51a466375bd2a8 1-316
+ascend910c/patches/apply_qsa_fast_decode_gather_patch.py
+  h_51a466375bd2a8 1-294
+ascend910c/patches/apply_qsa_fast_dispatch_patch.py
+  h_51a466375bd2a8 1-163
+ascend910c/patches/apply_qsa_fast_prefill_kernels_patch.py
+  h_51a466375bd2a8 1-735
+ascend910c/patches/apply_qsa_nosync_patch.py
+  h_51a466375bd2a8 1-262
+ascend910c/patches/apply_qsa_v5_prefill_opt_patch.py
+  h_51a466375bd2a8 1-169
+ascend910c/patches/apply_qwen4_ascend_shim.py
+  h_51a466375bd2a8 1-265
+ascend910c/patches/apply_shared_experts_bf16_fix.py
+  h_51a466375bd2a8 1-102
+ascend910c/patches/apply_w8a8_bf16_patch.py
+  h_51a466375bd2a8 1-208
+ascend910c/patches/apply_worker_cache_granularity_patch.py
+  h_51a466375bd2a8 1-102
+ascend910c/patches/make_serving_dir.py
+  h_51a466375bd2a8 1-108
+ascend910c/patches/qsa_head256_fallback_v4.py
+  h_51a466375bd2a8 1-852
+ascend910c/patches/qwen4_shim/patch_qwen4_config.py
+  h_51a466375bd2a8 1-127
+ascend910c/patches/qwen4_shim/patch_qwen4_parser.py
+  h_51a466375bd2a8 1-85
+ascend910c/patches/qwen4_shim/patch_qwen4_renderer.py
+  h_51a466375bd2a8 1-288
+ascend910c/scripts/apply_all_patches.sh
+  h_51a466375bd2a8 1-98
+ascend910c/scripts/serve_live_ascend910c.sh
+  h_51a466375bd2a8 1-233
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "dd81d5c7c23e1823ad1d3c79fb325dcaf6ff03f4",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
