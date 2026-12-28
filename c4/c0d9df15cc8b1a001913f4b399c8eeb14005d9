@@ -1,0 +1,16 @@
+ascend910c/scripts/serve_live_ascend910c.sh
+  h_51a466375bd2a8 63
+live/server.py
+  h_51a466375bd2a8 47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c4c0d9df15cc8b1a001913f4b399c8eeb14005d9",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
