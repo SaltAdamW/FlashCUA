@@ -1,0 +1,14 @@
+live/session.py
+  h_51a466375bd2a8 627-628,634
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "091bfa733e7833ff64b17872d4afb25f5468c21d",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
