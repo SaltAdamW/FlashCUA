@@ -1,0 +1,18 @@
+ascend910c/bench/bench_astra_ssim.py
+  h_51a466375bd2a8 335-341,355-356,358-365,367,384,393,402-403,417,488-491,502,524-525,625,692-693,697-699
+ascend910c/patches/apply_astra_ssim_prune_patch.py
+  h_51a466375bd2a8 62-63,69,82-92,137,142,147-163,165-212,437,464,467,476,481,487,491,506,511,514,543,549,558,563,841,846,889,1010,1061,1065,1082,1101,1109
+ascend910c/results/w5d_astra_th95_d1_120.summary.json
+  h_51a466375bd2a8 1-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "85a6e152ac8aeabef4fd57089b05d292d68d00de",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
