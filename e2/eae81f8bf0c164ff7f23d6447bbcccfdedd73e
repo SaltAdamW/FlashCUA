@@ -1,0 +1,16 @@
+.gitignore
+  h_51a466375bd2a8 139-141
+ascend910c/README.md
+  h_51a466375bd2a8 52-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e2eae81f8bf0c164ff7f23d6447bbcccfdedd73e",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
