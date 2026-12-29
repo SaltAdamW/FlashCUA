@@ -1,0 +1,28 @@
+live/backends/vllm.py
+  h_51a466375bd2a8 40-58,75-82,107-111,123-130,231-234,255-256,271
+live/net/src/lib.rs
+  h_51a466375bd2a8 12-14,17,59-79,107-235,239-266,323,351
+live/net/src/path.rs
+  h_51a466375bd2a8 33-34,61-77,80,86-89,108,110-115
+live/progtest.py
+  h_51a466375bd2a8 27-28
+live/server.py
+  h_51a466375bd2a8 90
+live/session.py
+  h_51a466375bd2a8 79-84,138-145,167-170,172,227-231,258-263,267,279,386,392-400,479-491,494,496-498,500-501,516,525,534,557,578-585,589,599,626-627,630-631,633-634
+live/wire.py
+  h_51a466375bd2a8 2,4,6-7,17-19,92-96,114-330
+tests/test_live_session_fixes.py
+  h_51a466375bd2a8 1-241
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ad98ad091b1e415f7d25ed357e47dedaa7fa8330",
+  "prompts": {},
+  "humans": {
+    "h_51a466375bd2a8": {
+      "author": "whwhwh <15385368723@163.com>"
+    }
+  }
+}
